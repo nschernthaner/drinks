@@ -1,0 +1,11 @@
+[33mcommit 46fda69a2f60ef843cdc1bafb91357a29a97b8c5[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m
+Author: Nico Schernthaner <nschernthaner@schueler.hakzell.at>
+Date:   Mon Dec 1 12:32:28 2025 +0100
+
+    add readme
+
+[33mcommit bb0f9cfaccb9f83b7d79df1581353e4d30b148f2[m
+Author: Nico Schernthaner <nschernthaner@schueler.hakzell.at>
+Date:   Mon Dec 1 12:31:57 2025 +0100
+
+    add ignore file

@@ -1,0 +1,19 @@
+{
+    "name": "nschernthaner/drinks",
+    "description": "A drink library",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Nschernthaner\\Drinks\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nico Schernthaner",
+            "email": "nschernthaner@schueler.hakzell.at"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
